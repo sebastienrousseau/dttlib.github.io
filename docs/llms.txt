@@ -1,5 +1,14 @@
 # DTT Lib
+> Deterministic date, time, and timezone manipulation library for Rust with zero heap allocations, sub-nanosecond precision, and full ISO 8601/RFC 3339 compliance.
 
-> High-performance date and time operations, RFC compliance, and microsecond parsing for Rust applications.
-
-Language: en-GB
+## Core Documentation & Resources
+- Homepage: https://dttlib.com/
+- Getting Started: https://dttlib.com/getting-started/
+- Formats & ISO: https://dttlib.com/formats/
+- Features: https://dttlib.com/features/
+- API Reference: https://dttlib.com/documentation/
+- Examples: https://dttlib.com/examples/
+- Benchmarks: https://dttlib.com/benchmarks/
+- Architecture: https://dttlib.com/architecture/
+- Security: https://dttlib.com/security/
+- About Sebastien Rousseau: https://dttlib.com/about/
