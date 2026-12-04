@@ -22,8 +22,8 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <h1>Deterministic date, time & timezone engine.<br>Sub-nanosecond precision. Zero allocations.</h1>
 <p class="hero-lead">An open-source, high-throughput Rust library engineered for institutional financial transactions, distributed clock synchronization, and high-frequency temporal parsing with zero heap allocations and full ISO 8601 / RFC 3339 conformance.</p>
 <div class="hero-actions">
-<a href="/getting-started/index.html" class="btn-primary-quantum">Get Started (Crate & CLI) →</a>
-<a href="/features/index.html" class="btn-secondary-quantum">Explore Capabilities</a>
+<a href="/getting-started/" class="btn-primary-quantum">Get Started (Crate & CLI) →</a>
+<a href="/features/" class="btn-secondary-quantum">Explore Capabilities</a>
 </div>
 </section>
 
@@ -34,7 +34,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <div class="stat-card">
 <div class="stat-figure">&lt; 1.2 ns</div>
 <div class="stat-label">Parse Latency</div>
-<div class="stat-source">Zero-allocation byte parser · <a href="/benchmarks/index.html">Benchmark Specs ↗</a></div>
+<div class="stat-source">Zero-allocation byte parser · <a href="/benchmarks/">Benchmark Specs ↗</a></div>
 </div>
 </div>
 
@@ -42,7 +42,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <div class="stat-card">
 <div class="stat-figure">100% ISO 8601</div>
 <div class="stat-label">RFC 3339 & 2822</div>
-<div class="stat-source">Strict temporal standards · <a href="/formats/index.html">Format Matrix ↗</a></div>
+<div class="stat-source">Strict temporal standards · <a href="/formats/">Format Matrix ↗</a></div>
 </div>
 </div>
 
@@ -50,7 +50,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <div class="stat-card">
 <div class="stat-figure">0 Bytes</div>
 <div class="stat-label">Heap Allocation</div>
-<div class="stat-source">Stack-only no_std ready · <a href="/architecture/index.html">Memory Model ↗</a></div>
+<div class="stat-source">Stack-only no_std ready · <a href="/architecture/">Memory Model ↗</a></div>
 </div>
 </div>
 
@@ -58,7 +58,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <div class="stat-card">
 <div class="stat-figure">FinTech Ready</div>
 <div class="stat-label">ISO 20022 Timestamping</div>
-<div class="stat-source">pain.001 & pacs.008 support · <a href="/examples/index.html">Financial Use Cases ↗</a></div>
+<div class="stat-source">pain.001 & pacs.008 support · <a href="/examples/">Financial Use Cases ↗</a></div>
 </div>
 </div>
 
@@ -86,7 +86,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <h3 class="bento-title">High-Speed ISO 8601 Parser</h3>
 <p class="bento-desc">Parse RFC 3339, RFC 2822, and custom financial timestamp strings directly from byte slices without string copying or heap allocations.</p>
 </div>
-<a href="/formats/index.html" class="author-link">View Formatting Specs →</a>
+<a href="/formats/" class="author-link">View Formatting Specs →</a>
 </div>
 
 <div class="bento-card bento-col-4">
@@ -95,7 +95,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <h3 class="bento-title">IANA Timezone Conversions</h3>
 <p class="bento-desc">Deterministic offset lookups and daylight saving transitions across all global financial market hours with zero external runtime dependencies.</p>
 </div>
-<a href="/features/index.html" class="author-link">Explore Timezone Engine →</a>
+<a href="/features/" class="author-link">Explore Timezone Engine →</a>
 </div>
 
 <div class="bento-card bento-col-4">
@@ -104,7 +104,7 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <h3 class="bento-title">ISO 20022 Temporal Validation</h3>
 <p class="bento-desc">Ensure strict transaction settlement timestamp formatting (`CreationDateTime`, `SettlementDate`) required for FedNow, SEPA, and CHAPS payment messages.</p>
 </div>
-<a href="/examples/index.html" class="author-link">Explore FinTech Patterns →</a>
+<a href="/examples/" class="author-link">Explore FinTech Patterns →</a>
 </div>
 </div>
 </section>
@@ -118,8 +118,8 @@ banner_alt: "DTT Lib — Date, Time & Timezone Utilities for Rust"
 <h2 class="h3 fw-bold text-headline mb-3">Add DTT Lib to Your Cargo.toml</h2>
 <p class="text-muted mb-4">Integrate high-speed date and time manipulation into your Rust services with zero unsafe code.</p>
 <div class="d-flex gap-3 flex-wrap">
-<a href="/getting-started/index.html" class="btn-primary-quantum">Quickstart Guide →</a>
-<a href="/documentation/index.html" class="btn-secondary-quantum">API Reference</a>
+<a href="/getting-started/" class="btn-primary-quantum">Quickstart Guide →</a>
+<a href="/documentation/" class="btn-secondary-quantum">API Reference</a>
 </div>
 </div>
 <div class="col-lg-6">
@@ -186,8 +186,8 @@ println!("Unix Timestamp: {}", dt.timestamp);</code></pre>
 <h2 class="h2 fw-bold text-headline mb-3">Optimize Your Temporal Data Pipelines Today</h2>
 <p class="text-muted fs-5 mb-4 max-w-2xl mx-auto">Get started in minutes with the Rust crate or explore comprehensive formatting guides:</p>
 <div class="d-flex justify-content-center gap-3 flex-wrap">
-<a href="/getting-started/index.html" class="btn-primary-quantum">Get Started (Install) →</a>
+<a href="/getting-started/" class="btn-primary-quantum">Get Started (Install) →</a>
 <a href="https://github.com/sebastienrousseau/dttlib.github.io" target="_blank" rel="noopener noreferrer" class="btn-secondary-quantum">View on GitHub (Stars & Code) ↗</a>
-<a href="/documentation/index.html" class="btn-secondary-quantum">API Reference</a>
+<a href="/documentation/" class="btn-secondary-quantum">API Reference</a>
 </div>
 </section>

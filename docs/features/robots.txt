@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://dttlib.com/features/index.html/sitemap.xml
+Sitemap: https://dttlib.com/features/sitemap.xml

@@ -73,15 +73,15 @@ def llms_txt(base_url):
 
 ## Core Documentation & Resources
 - Homepage: {base_url}/
-- Getting Started: {base_url}/getting-started/index.html
-- Formats & ISO: {base_url}/formats/index.html
-- Features: {base_url}/features/index.html
-- API Reference: {base_url}/documentation/index.html
-- Examples: {base_url}/examples/index.html
-- Benchmarks: {base_url}/benchmarks/index.html
-- Architecture: {base_url}/architecture/index.html
-- Security: {base_url}/security/index.html
-- About Sebastien Rousseau: {base_url}/about/index.html
+- Getting Started: {base_url}/getting-started/
+- Formats & ISO: {base_url}/formats/
+- Features: {base_url}/features/
+- API Reference: {base_url}/documentation/
+- Examples: {base_url}/examples/
+- Benchmarks: {base_url}/benchmarks/
+- Architecture: {base_url}/architecture/
+- Security: {base_url}/security/
+- About Sebastien Rousseau: {base_url}/about/
 """
 
 
