@@ -1,0 +1,5 @@
+.assetsignore
+.meta
+.ssg
+.ssg-cache
+.ssg-plugin-cache.json

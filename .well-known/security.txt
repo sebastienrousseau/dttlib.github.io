@@ -2,5 +2,5 @@
 Contact: https://github.com/sebastienrousseau/dttlib.github.io/security/advisories/new
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en, fr
-Canonical: https://dttlib.github.io/.well-known/security.txt
+Canonical: https://dttlib.com/.well-known/security.txt
 Policy: https://github.com/sebastienrousseau/dttlib.github.io/security/policy
