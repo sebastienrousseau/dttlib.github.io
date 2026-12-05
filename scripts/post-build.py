@@ -1,5 +1,6 @@
 import glob
 import html
+import json
 import os
 import re
 import shutil
@@ -124,6 +125,67 @@ def clean_html_files(targets, base_url):
                 f.write(clean_html(content, base_url))
 
 
+ROBOTS_META_RE = re.compile(r'<meta name="robots" content="[^"]*"\s*/?>')
+NOT_FOUND = "/404/"
+# Build-only files ssg leaves in its output: wrangler does not upload them.
+ASSETSIGNORE = (".assetsignore", ".meta", ".ssg", ".ssg-cache", ".ssg-plugin-cache.json")
+FEED_BLOCKS = {
+    "rss.xml": r"\s*<item>.*?</item>",
+    "atom.xml": r"\s*<entry>.*?</entry>",
+    "news-sitemap.xml": r"\s*<url>.*?</url>",
+}
+
+
+def publish_not_found(d, base_url):
+    """Publish the not-found page as a noindex /404.html.
+
+    ssg writes it to /404/index.html, a URL that answers 200 (a soft 404 to
+    a crawler). Workers static assets serve /404.html for every missing path
+    (not_found_handling: 404-page in worker/wrangler.jsonc), and
+    worker/not-found.js gives /404 itself a 404 status.
+    """
+    page = os.path.join(d, "404", "index.html")
+    with open(page, "r", encoding="utf-8") as f:
+        text = f.read().replace(base_url + NOT_FOUND, base_url + "/404.html")
+    text, count = ROBOTS_META_RE.subn('<meta name="robots" content="noindex, follow">', text, count=1)
+    if count != 1:
+        raise SystemExit(f"post-build: no robots meta in {page}")
+    with open(os.path.join(d, "404.html"), "w", encoding="utf-8") as f:
+        f.write(text)
+    shutil.rmtree(os.path.dirname(page))
+
+
+def prune_feeds(d, url):
+    """Drop the not-found page from the RSS, Atom and JSON feeds and the news sitemap."""
+    for name, block in FEED_BLOCKS.items():
+        path = os.path.join(d, name)
+        if not os.path.isfile(path):
+            continue
+        with open(path, "r", encoding="utf-8") as f:
+            text = f.read()
+        text = re.sub(block, lambda m: "" if url in m.group(0) else m.group(0), text, flags=re.DOTALL)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+    path = os.path.join(d, "feed.json")
+    if os.path.isfile(path):
+        with open(path, "r", encoding="utf-8") as f:
+            feed = json.load(f)
+        feed["items"] = [i for i in feed.get("items", []) if url not in (i.get("url"), i.get("id"))]
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
+
+
+def prepare_for_workers(targets, base_url):
+    """Publish the 404 page, write .assetsignore and drop the Pages CNAME."""
+    for d in targets:
+        publish_not_found(d, base_url)
+        prune_feeds(d, base_url + NOT_FOUND)
+        write_text([d], ".assetsignore", "\n".join(ASSETSIGNORE) + "\n")
+        cname = os.path.join(d, "CNAME")
+        if os.path.exists(cname):
+            os.remove(cname)
+
+
 def post_build():
     output_dir = "public"
     docs_dir = "docs"
@@ -131,9 +193,9 @@ def post_build():
     targets = [output_dir, docs_dir]
 
     mirror_output(output_dir, docs_dir)
-    write_text(targets, "CNAME", "dttlib.com\n")
     write_text(targets, "llms.txt", llms_txt(base_url))
     clean_html_files(targets, base_url)
+    prepare_for_workers(targets, base_url)
     # After cleaning, so each URL is the canonical the page finally carries.
     all_pages = write_sitemap(output_dir, targets, base_url)
 
