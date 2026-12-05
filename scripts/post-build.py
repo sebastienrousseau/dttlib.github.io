@@ -175,9 +175,38 @@ def prune_feeds(d, url):
             f.write(json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
 
 
+def publish_security_txt(targets):
+    """Publish the RFC 9116 security.txt at /.well-known/ and the root.
+
+    ssg writes an empty /security.txt; the source is .well-known/security.txt.
+    """
+    with open(os.path.join(".well-known", "security.txt"), "r", encoding="utf-8") as f:
+        text = f.read()
+    if "Contact:" not in text or "Expires:" not in text:
+        raise SystemExit("post-build: .well-known/security.txt lacks Contact or Expires")
+    for d in targets:
+        os.makedirs(os.path.join(d, ".well-known"), exist_ok=True)
+        write_text([d, os.path.join(d, ".well-known")], "security.txt", text)
+
+
+# ssg writes these beside every page too; pages link only the root copies,
+# and crawlers read only the root robots.txt, which names /sitemap.xml.
+PER_DIRECTORY = ("manifest.json", "news-sitemap.xml", "robots.txt", "rss.xml", "sitemap.xml")
+
+
+def remove_per_directory_copies(d):
+    """Delete the copies ssg writes below the root (with malformed URLs)."""
+    for name in PER_DIRECTORY:
+        for path in glob.glob(os.path.join(d, "*", "**", name), recursive=True):
+            if not os.path.relpath(path, d).startswith(".well-known"):
+                os.remove(path)
+
+
 def prepare_for_workers(targets, base_url):
     """Publish the 404 page, write .assetsignore and drop the Pages CNAME."""
+    publish_security_txt(targets)
     for d in targets:
+        remove_per_directory_copies(d)
         publish_not_found(d, base_url)
         prune_feeds(d, base_url + NOT_FOUND)
         write_text([d], ".assetsignore", "\n".join(ASSETSIGNORE) + "\n")
