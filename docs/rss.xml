@@ -124,15 +124,6 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Page Not Found (404) | DTT Lib</title>
-      <link>https://dttlib.com/404/</link>
-      <description>The requested documentation page could not be found.</description>
-      <guid isPermaLink="true">https://dttlib.com/404/</guid>
-      <pubDate></pubDate>
-      <author>Sebastien Rousseau</author>
-      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
       <title>Performance Benchmarks: DTT Lib vs Chrono & Time</title>
       <link>https://dttlib.com/benchmarks/</link>
       <description>Empirical benchmarks measuring parse throughput and serialization latency across 1,000,000 dates.</description>

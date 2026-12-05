@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-  <loc>https://dttlib.com/404/</loc>
-  <news:news>
-    <news:publication>
-      <news:name>Sebastien Rousseau</news:name>
-      <news:language>en-GB</news:language>
-    </news:publication>
-    <news:publication_date></news:publication_date>
-    <news:title>Page Not Found (404) | DTT Lib</news:title>
-    <news:keywords>404 not found</news:keywords>
-  </news:news>
-</url>
-<url>
   <loc>https://dttlib.com/about/</loc>
   <news:news>
     <news:publication>

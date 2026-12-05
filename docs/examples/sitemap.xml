@@ -5,4 +5,108 @@
         xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-    </urlset>
+    <url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//thanks/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//terms/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//security/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//privacy/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//offline/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//made-with-ssg/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//getting-started/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//formats/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//features/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//faqs/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//examples/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//documentation/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//contributing/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//contact/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//changelog/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//benchmarks/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//architecture/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//accessibility/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//about/index.html</loc>
+</url>
+<url>
+  <changefreq>weekly</changefreq>
+  <lastmod></lastmod>
+  <loc>https://dttlib.com/examples//404/index.html</loc>
+</url></urlset>
