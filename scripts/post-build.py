@@ -207,6 +207,9 @@ def prepare_for_workers(targets, base_url):
     publish_security_txt(targets)
     for d in targets:
         remove_per_directory_copies(d)
+        # The layouts link /favicon.ico; the file is the dtt favicon from
+        # cloudcdn.pro (clients/dtt/v1/favicon.ico).
+        shutil.copy2(os.path.join("static", "favicon.ico"), os.path.join(d, "favicon.ico"))
         publish_not_found(d, base_url)
         prune_feeds(d, base_url + NOT_FOUND)
         write_text([d], ".assetsignore", "\n".join(ASSETSIGNORE) + "\n")
